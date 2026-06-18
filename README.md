@@ -97,16 +97,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/AtharRizwan?tab=repositories&sort=stars">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AtharRizwan&theme=radical&hide_border=true" alt="Top Repos"/>
-  </a>
-</p>
-
----
-
 ### 🤝 Let's Connect
 
 <p align="center">
