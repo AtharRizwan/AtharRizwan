@@ -11,6 +11,7 @@
 - 🎯 Passionate about **Machine Learning** and **Deep Learning**
 - 🔍 Exploring the world of **Artificial Intelligence** and **Data Science**
 - 💡 Always eager to learn new technologies and solve complex problems
+- ⚔️ Active **Competitive Programmer** on Codeforces, LeetCode & CodeChef
 - 🌱 Looking to collaborate on exciting **ML/DL** projects
 
 ---
@@ -54,6 +55,24 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
   <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim"/>
   <img src="https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white" alt="Tmux"/>
+</p>
+
+---
+
+### 🏆 Competitive Programming
+
+<p align="center">
+  <a href="https://codeforces.com/profile/Ashborn126" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-0056B3?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/atharrizwan234/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="https://www.codechef.com/users/atharrizwan234" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  </a>
 </p>
 
 ---
