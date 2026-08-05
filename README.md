@@ -8,11 +8,8 @@
 
 ### 🧑‍💻 About Me
 
-- 🎯 Passionate about **Machine Learning** and **Deep Learning**
-- 🔍 Exploring the world of **Artificial Intelligence** and **Data Science**
 - 💡 Always eager to learn new technologies and solve complex problems
 - ⚔️ Active **Competitive Programmer** on Codeforces, LeetCode & CodeChef
-- 🌱 Looking to collaborate on exciting **ML/DL** projects
 
 ---
 
