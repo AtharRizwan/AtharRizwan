@@ -88,12 +88,6 @@
 
 ---
 
-### 📈 Activity Graph
-
-[![Athar's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharRizwan&theme=redical&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
 ### 🤝 Let's Connect
 
 <p align="center">
