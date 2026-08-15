@@ -39,7 +39,7 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/llama.cpp-FFFFFF?style=for-the-badge&logo=cpp&logoColor=black" alt="llama.cpp"/>
+  <img src="https://img.shields.io/badge/llama.cpp-FFFFFF?style=for-the-badge&logo=cplusplus&logoColor=black" alt="llama.cpp"/>
 </p>
 
 #### Tools & Platforms
@@ -79,7 +79,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AtharRizwan&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
   &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AtharRizwan&theme=radical&hide_border=true" alt="Streak Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=AtharRizwan&theme=radical&hide_border=true" alt="Streak Stats"/>
 </p>
 
 <p align="center">
