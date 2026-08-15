@@ -77,13 +77,13 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AtharRizwan&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharRizwan&theme=radical" alt="GitHub Stats"/>
   &nbsp;
   <img src="https://streak-stats.demolab.com/?user=AtharRizwan&theme=radical&hide_border=true" alt="Streak Stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtharRizwan&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharRizwan&theme=radical" alt="Top Languages"/>
 </p>
 
 ---
