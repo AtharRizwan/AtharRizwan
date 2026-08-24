@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Athar</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36D1DC&center=true&vCenter=true&random=true&width=435&lines=Machine+Learning+Enthusiast;Deep+Learning+Explorer;Open+Source+Contributor" alt="Typing SVG" />
-</p>
-
 ---
 
 ### 🧑‍💻 About Me
