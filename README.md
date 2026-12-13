@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="A tmux window. whoami prints Muhammad Athar. now.txt says: software engineer at Educative, working on the learning platform and Fenzo.ai. ls ~/code lists chess-analysis-engine, tmux-catwalk, nust-smart-banker and lifely. A pixel cat walks along the top of the window." />
+  <img src="assets/header.svg" width="100%" alt="A terminal window. whoami prints Muhammad Athar. now.txt says: software engineer at Educative, working on the learning platform and Fenzo.ai. ls ~/code lists chess-analysis-engine, tmux-catwalk, nust-smart-banker and lifely. A pixel cat walks along the top of the window." />
 </p>
 
 ## Tech stack

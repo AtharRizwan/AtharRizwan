@@ -1,4 +1,4 @@
-"""Build assets/header.svg: a tmux pane that types a short session while a
+"""Build assets/header.svg: a terminal window that types a short session while a
 pixel cat walks along its top edge (a nod to tmux-catwalk).
 
 Edit SESSION or the sprites below and rerun:  python3 scripts/build_header.py
@@ -6,8 +6,8 @@ Edit SESSION or the sprites below and rerun:  python3 scripts/build_header.py
 
 from pathlib import Path
 
-from svgkit import (BRIGHT, INK, INK_SOFT, LINE, MUTED, NAVY, PRIMARY, SKY,
-                    SURFACE, FONT_FAMILY, esc, font_face_css, text_width)
+from svgkit import (BRIGHT, INK, INK_SOFT, LINE, NAVY, PRIMARY, SKY,
+                    FONT_FAMILY, esc, font_face_css, text_width)
 
 OUT = Path(__file__).resolve().parent.parent / "assets" / "header.svg"
 
@@ -17,7 +17,6 @@ PAD_X = 24
 FONT = 15
 LINE_H = 25
 FIRST_BASELINE = WIN_Y + 36
-STATUS_H = 26
 CW = text_width("x", FONT)  # one character cell
 
 PROMPT = [("athar@arch", BRIGHT, True), (":", INK_SOFT, False),
@@ -37,10 +36,6 @@ TYPE_SPEED = 0.07     # seconds per character
 THINK = 0.5           # pause between prompt and typing
 RUN = 0.35            # pause between typing and output
 NEXT = 0.25           # pause between output and next prompt
-
-STATUS_LEFT = " athar "
-STATUS_WINDOWS = ["0:educative*", "1:nvim", "2:codeforces", "3:chess-engine"]
-STATUS_RIGHT = " git:main "
 
 # --- pixel cat -------------------------------------------------------------
 # B body, D darker stripes and nose, E eye, . empty.  Facing right.
@@ -110,7 +105,6 @@ def tspans(segments) -> str:
 def build() -> str:
     css = [font_face_css(), f"""
 text{{font-family:{FONT_FAMILY},ui-monospace,monospace;font-size:{FONT}px}}
-.st{{font-size:13px}}
 .s{{animation:show .01s linear both}}
 .cover{{visibility:hidden}}
 @keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
@@ -155,32 +149,8 @@ text{{font-family:{FONT_FAMILY},ui-monospace,monospace;font-size:{FONT}px}}
         f'style="animation:blink 1.1s steps(1,end) {t:.2f}s infinite"/></g>'
     )
 
-    status_y = y + 20
-    win_h = status_y + STATUS_H - WIN_Y
+    win_h = y + 24 - WIN_Y
     height = WIN_Y + win_h + 2
-
-    # status bar
-    sc = text_width("x", 13)
-    sb = [f'<rect x="0" y="{status_y}" width="{W}" height="{STATUS_H}" fill="{SURFACE}"/>']
-    base = status_y + 17.5
-    lw = len(STATUS_LEFT) * sc
-    sb.append(f'<rect x="0" y="{status_y}" width="{lw:.1f}" height="{STATUS_H}" fill="{PRIMARY}"/>')
-    sb.append(f'<text class="st" x="0" y="{base}" fill="{INK}" font-weight="700" xml:space="preserve">{esc(STATUS_LEFT)}</text>')
-    x = lw + sc
-    for w in STATUS_WINDOWS:
-        active = w.endswith("*")
-        ww = (len(w) + 2) * sc
-        if active:
-            sb.append(f'<rect x="{x:.1f}" y="{status_y + 4}" width="{ww:.1f}" height="{STATUS_H - 8}" rx="3" fill="{BRIGHT}"/>')
-        weight = ' font-weight="700"' if active else ""
-        sb.append(f'<text class="st" x="{x + sc:.1f}" y="{base}" fill="{NAVY if active else MUTED}"'
-                  f'{weight}>{esc(w)}</text>')
-        x += ww + sc
-    rw = len(STATUS_RIGHT) * sc
-    sb.append(f'<rect x="{W - rw:.1f}" y="{status_y}" width="{rw:.1f}" height="{STATUS_H}" fill="{PRIMARY}"/>')
-    sb.append(f'<text class="st" x="{W - rw:.1f}" y="{base}" fill="{INK}" xml:space="preserve">{esc(STATUS_RIGHT)}</text>')
-    host = "athar@arch "
-    sb.append(f'<text class="st" x="{W - rw - len(host) * sc:.1f}" y="{base}" fill="{INK_SOFT}" xml:space="preserve">{esc(host)}</text>')
 
     # cat timing, as fractions of one cycle
     walk = CAT_CYCLE - CAT_SIT_FOR
@@ -224,7 +194,7 @@ text{{font-family:{FONT_FAMILY},ui-monospace,monospace;font-size:{FONT}px}}
         f'<style>{"".join(css)}</style>'
         f'<defs><clipPath id="win"><rect x="1" y="{WIN_Y}" width="{W - 2}" height="{win_h}" rx="10"/></clipPath></defs>'
         f'<rect x="1" y="{WIN_Y}" width="{W - 2}" height="{win_h}" rx="10" fill="{NAVY}"/>'
-        f'<g clip-path="url(#win)">{"".join(body)}{"".join(sb)}</g>'
+        f'<g clip-path="url(#win)">{"".join(body)}</g>'
         f'<rect x="1" y="{WIN_Y}" width="{W - 2}" height="{win_h}" rx="10" fill="none" stroke="{LINE}" stroke-width="1.5"/>'
         f'{cat}</svg>\n'
     )
