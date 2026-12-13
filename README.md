@@ -4,70 +4,7 @@
 
 ## Tech stack
 
-<table>
-  <tr>
-    <td><b>At&nbsp;Educative</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-2B5FD9?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Flask-2B5FD9?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/Google_Cloud-2B5FD9?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-      <img src="https://img.shields.io/badge/LangChain-2B5FD9?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Machine&nbsp;learning</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-2B5FD9?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/PyTorch-2B5FD9?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/TensorFlow-2B5FD9?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/NumPy-2B5FD9?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-2B5FD9?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Jupyter-2B5FD9?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>LLM&nbsp;apps</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Hugging_Face-2B5FD9?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
-      <img src="https://img.shields.io/badge/Qdrant-2B5FD9?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
-      <img src="https://img.shields.io/badge/Ollama-2B5FD9?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-      <img src="https://img.shields.io/badge/llama.cpp-2B5FD9?style=flat-square" alt="llama.cpp" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Web&nbsp;and&nbsp;mobile</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-2B5FD9?style=flat-square&logo=react&logoColor=white" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-2B5FD9?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Django-2B5FD9?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/FastAPI-2B5FD9?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Flutter-2B5FD9?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Dart-2B5FD9?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <img src="https://img.shields.io/badge/Firebase-2B5FD9?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-      <img src="https://img.shields.io/badge/JavaScript-2B5FD9?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/MongoDB-2B5FD9?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/SQL-2B5FD9?style=flat-square&logo=sqlite&logoColor=white" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Daily&nbsp;setup</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Arch_Linux-2B5FD9?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-      <img src="https://img.shields.io/badge/Neovim-2B5FD9?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
-      <img src="https://img.shields.io/badge/tmux-2B5FD9?style=flat-square&logo=tmux&logoColor=white" alt="tmux" />
-      <img src="https://img.shields.io/badge/Git-2B5FD9?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/Bash-2B5FD9?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-      <img src="https://img.shields.io/badge/Docker-2B5FD9?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Also&nbsp;written</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-2B5FD9?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/C%23-2B5FD9?style=flat-square" alt="C#" />
-    </td>
-  </tr>
-</table>
+<img src="assets/stack.svg" width="100%" alt="Tech stack. work: TypeScript, Flask, Google Cloud, LangChain. ml: Python, PyTorch, TensorFlow. llm: Hugging Face, Qdrant, Ollama, llama.cpp. web: React, Node.js, Django, FastAPI, Flutter, Firebase. setup: Arch Linux, Neovim, tmux, Docker." />
 
 ## Competitive programming
 
