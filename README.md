@@ -1,107 +1,101 @@
-<h1 align="center">Hi, I'm Muhammad Athar</h1>
-
----
-
-### About Me
-
-- Always eager to learn new technologies and solve complex problems
-- Active **Competitive Programmer** on Codeforces, LeetCode & CodeChef
-
----
-
-### Tech Stack
-
-#### Languages
-
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="assets/header.svg" width="100%" alt="A tmux window. whoami prints Muhammad Athar. now.txt says: software engineer at Educative, working on the learning platform and Fenzo.ai. ls ~/code lists chess-analysis-engine, tmux-catwalk, nust-smart-banker and lifely. A pixel cat walks along the top of the window." />
 </p>
 
-#### Libraries & Frameworks
+## Tech stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/llama.cpp-FFFFFF?style=for-the-badge&logo=cplusplus&logoColor=black" alt="llama.cpp"/>
+<table>
+  <tr>
+    <td><b>At&nbsp;Educative</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-2B5FD9?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Flask-2B5FD9?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Google_Cloud-2B5FD9?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/LangChain-2B5FD9?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Machine&nbsp;learning</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-2B5FD9?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PyTorch-2B5FD9?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/TensorFlow-2B5FD9?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/NumPy-2B5FD9?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-2B5FD9?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Jupyter-2B5FD9?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>LLM&nbsp;apps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Hugging_Face-2B5FD9?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/Qdrant-2B5FD9?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+      <img src="https://img.shields.io/badge/Ollama-2B5FD9?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/llama.cpp-2B5FD9?style=flat-square" alt="llama.cpp" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web&nbsp;and&nbsp;mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-2B5FD9?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/Node.js-2B5FD9?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Django-2B5FD9?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/FastAPI-2B5FD9?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Flutter-2B5FD9?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-2B5FD9?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/Firebase-2B5FD9?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
+      <img src="https://img.shields.io/badge/JavaScript-2B5FD9?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/MongoDB-2B5FD9?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/SQL-2B5FD9?style=flat-square&logo=sqlite&logoColor=white" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Daily&nbsp;setup</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Arch_Linux-2B5FD9?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
+      <img src="https://img.shields.io/badge/Neovim-2B5FD9?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
+      <img src="https://img.shields.io/badge/tmux-2B5FD9?style=flat-square&logo=tmux&logoColor=white" alt="tmux" />
+      <img src="https://img.shields.io/badge/Git-2B5FD9?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Bash-2B5FD9?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+      <img src="https://img.shields.io/badge/Docker-2B5FD9?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Also&nbsp;written</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-2B5FD9?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/C%23-2B5FD9?style=flat-square" alt="C#" />
+    </td>
+  </tr>
+</table>
+
+## Competitive programming
+
+<a href="https://codeforces.com/profile/Ashborn126">
+  <img src="https://raw.githubusercontent.com/AtharRizwan/AtharRizwan/output/codeforces.svg" width="100%" alt="Codeforces rating history for Ashborn126, refreshed daily" />
+</a>
+
+<p>
+  <a href="https://codeforces.com/profile/Ashborn126"><img src="https://img.shields.io/badge/Codeforces-Ashborn126-2B5FD9?style=flat-square&logo=codeforces&logoColor=white&labelColor=0D1424" alt="Codeforces: Ashborn126" /></a>
+  <a href="https://leetcode.com/u/atharrizwan234/"><img src="https://img.shields.io/badge/LeetCode-atharrizwan234-2B5FD9?style=flat-square&logo=leetcode&logoColor=white&labelColor=0D1424" alt="LeetCode: atharrizwan234" /></a>
+  <a href="https://www.codechef.com/users/atharrizwan234"><img src="https://img.shields.io/badge/CodeChef-atharrizwan234-2B5FD9?style=flat-square&logo=codechef&logoColor=white&labelColor=0D1424" alt="CodeChef: atharrizwan234" /></a>
+  <img src="https://img.shields.io/badge/contest_language-C%2B%2B-2B5FD9?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0D1424" alt="Contest language: C++" />
 </p>
 
-#### Tools & Platforms
+## Activity
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim"/>
-  <img src="https://img.shields.io/badge/Tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white" alt="Tmux"/>
-</p>
+<img src="https://streak-stats.demolab.com/?user=AtharRizwan&hide_border=true&border_radius=10&card_width=880&background=0D1424&stroke=253352&ring=5B8DEF&fire=5B8DEF&currStreakNum=E7ECF6&sideNums=E7ECF6&currStreakLabel=8FB3F5&sideLabels=B6C2D9&dates=8593B0" width="100%" alt="GitHub contribution streak" />
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AtharRizwan/AtharRizwan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AtharRizwan/AtharRizwan/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/AtharRizwan/AtharRizwan/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
+</picture>
 
-### Competitive Programming
+## Connect
 
-<p align="center">
-  <a href="https://codeforces.com/profile/Ashborn126" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-0056B3?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/atharrizwan234/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/atharrizwan234" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharRizwan&theme=radical" alt="GitHub Stats"/>
-  &nbsp;
-  <img src="https://streak-stats.demolab.com/?user=AtharRizwan&theme=radical&hide_border=true" alt="Streak Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AtharRizwan&theme=radical" alt="Top Languages"/>
-</p>
-
----
-
-### Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/athar-rizwan-51450524a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:atharrizwan234@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/AtharRizwan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AtharRizwan&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+<p>
+  <a href="https://athar-rizwan.dev"><img src="https://img.shields.io/badge/Website-athar--rizwan.dev-2B5FD9?style=flat-square&labelColor=0D1424" alt="Website: athar-rizwan.dev" /></a>
+  <a href="https://linkedin.com/in/athar-rizwan-51450524a"><img src="https://img.shields.io/badge/LinkedIn-athar--rizwan-2B5FD9?style=flat-square&labelColor=0D1424" alt="LinkedIn: athar-rizwan" /></a>
+  <a href="mailto:atharrizwan234@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-2B5FD9?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1424" alt="Email" /></a>
 </p>
