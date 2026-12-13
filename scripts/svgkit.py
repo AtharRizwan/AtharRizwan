@@ -5,6 +5,7 @@ profile and the portfolio read as one thing.
 """
 
 import base64
+import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -25,6 +26,7 @@ FONT_FAMILY = "JBMono"
 CHAR_WIDTH_EM = 0.6
 
 _FONT_DIR = Path(__file__).parent / "fonts"
+ICONS = Path(__file__).parent / "icons"   # Simple Icons (CC0), one <path> each
 
 
 def font_face_css() -> str:
@@ -42,6 +44,15 @@ def font_face_css() -> str:
             f"src:url(data:font/woff2;base64,{b64}) format('woff2');}}"
         )
     return "\n".join(rules)
+
+
+def icon_path(slug: str) -> str:
+    """Path data of scripts/icons/<slug>.svg (24x24 viewBox)."""
+    svg = (ICONS / f"{slug}.svg").read_text(encoding="utf-8")
+    m = re.search(r'<path d="([^"]+)"', svg)
+    if not m:
+        raise SystemExit(f"no path in {slug}.svg")
+    return m.group(1)
 
 
 def text_width(text: str, size: float) -> float:

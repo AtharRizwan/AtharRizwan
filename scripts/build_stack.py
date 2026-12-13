@@ -7,15 +7,13 @@ https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/<slug>.svg into
 scripts/icons/, add it to STACK and rerun:  python3 scripts/build_stack.py
 """
 
-import re
 from pathlib import Path
 
 from svgkit import (BRIGHT, INK_SOFT, LINE, MUTED, NAVY, FONT_FAMILY, esc,
-                    font_face_css)
+                    font_face_css, icon_path)
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "assets" / "stack.svg"
-ICONS = ROOT / "icons"
 
 # (group, [(name, Simple Icons slug or None for a text mark)])
 STACK = [
@@ -26,6 +24,7 @@ STACK = [
              ("Ollama", "ollama"), ("llama.cpp", None)]),
     ("web", [("React", "react"), ("Node.js", "nodedotjs"), ("Django", "django"),
              ("FastAPI", "fastapi"), ("Flutter", "flutter"), ("Firebase", "firebase")]),
+    ("cp", [("C++", "cplusplus")]),
     ("setup", [("Arch Linux", "archlinux"), ("Neovim", "neovim"),
                ("tmux", "tmux"), ("Docker", "docker")]),
 ]
@@ -39,14 +38,6 @@ LABEL_X = 24
 CELL_X0 = 120
 CELL_W = 118
 ICON = 28
-
-
-def icon_path(slug: str) -> str:
-    svg = (ICONS / f"{slug}.svg").read_text(encoding="utf-8")
-    m = re.search(r'<path d="([^"]+)"', svg)
-    if not m:
-        raise SystemExit(f"no path in {slug}.svg")
-    return m.group(1)
 
 
 def build() -> str:
