@@ -1,15 +1,15 @@
-<h1 align="center">Hi 👋, I'm Muhammad Athar</h1>
+<h1 align="center">Hi, I'm Muhammad Athar</h1>
 
 ---
 
-### 🧑‍💻 About Me
+### About Me
 
-- 💡 Always eager to learn new technologies and solve complex problems
-- ⚔️ Active **Competitive Programmer** on Codeforces, LeetCode & CodeChef
+- Always eager to learn new technologies and solve complex problems
+- Active **Competitive Programmer** on Codeforces, LeetCode & CodeChef
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 #### Languages
 
@@ -52,7 +52,7 @@
 
 ---
 
-### 🏆 Competitive Programming
+### Competitive Programming
 
 <p align="center">
   <a href="https://codeforces.com/profile/Ashborn126" target="_blank">
@@ -70,7 +70,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AtharRizwan&theme=radical" alt="GitHub Stats"/>
@@ -84,7 +84,7 @@
 
 ---
 
-### 🤝 Let's Connect
+### Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/athar-rizwan-51450524a/" target="_blank">
